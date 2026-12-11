@@ -78,7 +78,7 @@ public final class IndicesRequestCache implements Closeable {
      */
     public static final Setting<Boolean> INDICES_CACHE_QUERY_ADAPTIVE_EVICTION = Setting.boolSetting(
         "indices.requests.cache.adaptive_eviction.enabled",
-        false,
+        true,
         Property.NodeScope
     );
     /**
